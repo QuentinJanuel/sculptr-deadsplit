@@ -1,2 +1,9 @@
 node_modules
 dist
+# Local only: the community collection's layouts (no stated licence; they live in
+# sculptr-deadsplit-layouts once cleared) and the tooling that binds them.
+public/layouts
+public/icons
+layouts-report.md
+scripts/bind.ts
+scripts/archive-ids.json
