@@ -37,7 +37,7 @@
   },
   "dependencies": {
     "@sculptr/detect": "^2.6.0",
-    "@sculptr/sdk": "^2.17.0"
+    "@sculptr/sdk": "^2.18.0"
   },
   "files": [
     "dist",
