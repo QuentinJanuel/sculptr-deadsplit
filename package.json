@@ -1,0 +1,29 @@
+{
+  "name": "@sculptr/deadsplit",
+  "version": "0.0.0",
+  "private": true,
+  "displayName": "DeadSplit",
+  "description": "Deaths and time per room, and boss attack splits, in the spirit of DeadSplit.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "concurrently -k \"vite build --watch --mode development\" \"vite preview\"",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test src/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.4",
+    "concurrently": "^10.0.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.0"
+  },
+  "dependencies": {
+    "@sculptr/detect": "^2.6.0",
+    "@sculptr/sdk": "^2.17.0"
+  },
+  "files": [
+    "dist"
+  ]
+}
